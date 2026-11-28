@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "插件工具包",
+    "description": "创建并检查 DeepSeek Harness 插件包（bundle）。`/new-plugin <包名>` 生成一个插件包目录，包含清单、Loader patch、Host 入口、图标、语言包和 README（加 `--client` 会附带浏览器半边）。`/verify-plugin [路径]` 运行打包检查清单（指向一个目录时，其中的每个插件包都会被检查）：清单与 exports、patch 行 id、语言包标题与描述、图标格式与 256 KiB 上限、files 覆盖、详情文档、Client 半边声明，以及 ES 模块语法。模型工具 `plugin_kit` 为 agent 执行同样的操作，但只在会话工作区内创建插件包，`verify` 只读。三者都作用于会话目录里的普通文件，不产生模型消息；同样的检查也可以在 shell 里通过 `bin/plugin-kit.mjs` 运行，出错时以退出码 1 结束。工具包从不安装插件包：把它加入配置档案始终是「插件」里的显式操作。"
+  }
+}

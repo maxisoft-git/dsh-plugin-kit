@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin kit",
+    "description": "Scaffold and verify DeepSeek Harness plugin bundles. /new-plugin <package-name> creates a bundle directory with manifest, Loader patch, Host entry, icon, locales, and README (add --client for a browser half). /verify-plugin [path] runs the packaging checklist (point it at a folder and every bundle inside is checked): manifest and exports, patch row ids, locale title and description, icon format and the 256 KiB limit, files coverage, detail document, Client-half declaration, and ES-module syntax. The model tool plugin_kit runs the same actions for the agent. All three work on ordinary files in the session directory and create no model message; the same checks run from a shell through bin/plugin-kit.mjs, which exits 1 on errors. The kit never installs a bundle: adding it to a profile stays an explicit Plugins action."
+  }
+}

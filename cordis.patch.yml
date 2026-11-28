@@ -1,0 +1,8 @@
+# dsh-plugin-kit bundle patch.
+#
+# One row: the package's main export is a plain Cordis Host plugin that
+# registers the /new-plugin and /verify-plugin human commands. There is no
+# Client half — both commands answer in the session's command plane.
+- insert:
+    - id: plugin-kit
+      name: 'dsh-plugin-kit'
